@@ -18,7 +18,7 @@ jobs:
       - name: install toolchain
         uses: dtolnay/rust-toolchain@master # need to be @master to specify custom toolchain
         with:
-          toolchain: 1.79.0 # match vers in rust-toolchain.toml
+          toolchain: 1.92.0 # match vers in rust-toolchain.toml
 
       - name: rust-cache
         uses: Swatinem/rust-cache@v2

@@ -3,7 +3,7 @@ use std::{collections::HashSet, error::Error};
 use mpl_token_metadata::accounts::Metadata;
 use sanctum_lst_list::SanctumLst;
 use serde::Deserialize;
-use solana_client::nonblocking::rpc_client::RpcClient;
+use solana_rpc_client::nonblocking::rpc_client::RpcClient;
 use solana_sdk::commitment_config::CommitmentConfig;
 
 use crate::common::{find_sanctum_lst_by_symbol_unwrapped, http_client, SOLANA_RPC_URL};

@@ -21,7 +21,7 @@ borsh = { workspace = true }
 lazy_static = { workspace = true }
 mpl-token-metadata = { workspace = true }
 reqwest = { workspace = true }
-solana-client = { workspace = true }
+solana-rpc-client = { workspace = true }
 solana-sdk = { workspace = true }
 spl_stake_pool_interface = { workspace = true }
 spl-token-2022 = { workspace = true }

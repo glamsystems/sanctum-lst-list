@@ -17,7 +17,7 @@ impl SanctumLstList {
     }
 
     pub fn load_from_str(s: &str) -> std::io::Result<Self> {
-        toml::from_str(s).map_err(|e| std::io::Error::new(std::io::ErrorKind::Other, e))
+        toml::from_str(s).map_err(std::io::Error::other)
     }
 
     pub fn load() -> Self {

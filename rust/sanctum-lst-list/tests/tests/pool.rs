@@ -1,7 +1,7 @@
 use borsh::BorshDeserialize;
 use sanctum_lst_list::{PoolInfo, SanctumLst};
-use solana_client::rpc_client::RpcClient;
 use solana_program::pubkey::Pubkey;
+use solana_rpc_client::rpc_client::RpcClient;
 use spl_stake_pool_interface::{StakePool, ValidatorList, ValidatorStakeInfo};
 use spl_token_2022::extension::StateWithExtensions;
 

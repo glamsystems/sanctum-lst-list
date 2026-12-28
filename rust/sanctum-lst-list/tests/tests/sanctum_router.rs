@@ -1,7 +1,7 @@
 use std::error::Error;
 
-use solana_client::rpc_client::RpcClient;
 use solana_program::pubkey::Pubkey;
+use solana_rpc_client::rpc_client::RpcClient;
 use spl_token_2022::{extension::StateWithExtensions, state::AccountState};
 
 use crate::common::{find_sanctum_lst_by_symbol_unwrapped, SOLANA_RPC_URL};

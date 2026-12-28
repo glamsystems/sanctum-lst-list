@@ -3,20 +3,20 @@ resolver = "2"
 members = ["sanctum-lst-list", "tojup"]
 
 [workspace.dependencies]
-borsh = "^0.9"
+borsh = "^1"
 clap = { version = "^4", features = ["derive"] }
 csv = "^1"
 lazy_static = "^1"
-mpl-token-metadata = "^4"
-reqwest = "^0.11"
+mpl-token-metadata = "^5"
+reqwest = "^0.12"
 sanctum-macros = "^1"
 serde = { version = "^1", features = ["derive"] }
 serde_with = "^3"
-solana-client = ">=1"
+solana-rpc-client = "^2.3"
 solana-program = ">=1"
-solana-sdk = ">=1"
+solana-sdk = "^2.3"
 spl_stake_pool_interface = { git = "https://github.com/igneous-labs/sanctum-solana-utils", branch = "master" }
-spl-token-2022 = "^1"
+spl-token-2022 = "^8"
 tokio = "^1"
 toml = ">=0.1"
 
